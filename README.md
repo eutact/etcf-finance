@@ -1,6 +1,6 @@
 # ETCF Finance
 
-**Version 0.2.0 · local review, 9 December 2026.** Review About, contextual help and annual reporting locally before push. Follow the [production launch guide](docs/production-launch.md) for Supabase, Google Workspace and Vercel setup for `finance.edmontontamilcatholics.ca`. The live registration link and temporary test data are not bundled with the application.
+**Version 0.2.0 · reviewed locally, 9–10 December 2026.** Source repository: [eutact/etcf-finance](https://github.com/eutact/etcf-finance), branch `main`. Follow the [production launch guide](docs/production-launch.md) for Supabase, Google Workspace and Vercel setup for `finance.edmontontamilcatholics.ca`. The live registration link and temporary test data are not bundled with the application.
 
 A simple internal monthly Tamil Mass collection and expense tracker for Edmonton Tamil Catholic Family. All project files are inside `etcf-finance/`; the public website and Sanity CMS are separate.
 
@@ -67,6 +67,6 @@ With a build made without Supabase variables, start `npm run preview -- --port 5
 
 ## Production remains separate
 
-No push, merge, deployment, production connection or publication is authorized until review. [Production setup](docs/production-setup.md) covers Supabase migrations, the approved-user bootstrap and Auth hook, Google Workspace OAuth, private Sheets service-account sharing, environment variables and a separate Vercel project rooted at `etcf-finance`.
+The source changes were approved for `main` on 10 December 2026. Production provisioning and launch remain separate manual steps. [Production setup](docs/production-setup.md) covers Supabase migrations, the approved-user bootstrap and Auth hook, Google Workspace OAuth, private Sheets service-account sharing, environment variables and a separate Finance Vercel project.
 
 Keep secrets server-side; never put a service-role key or Google private key in `VITE_*` variables. A Supabase service-role key is not needed by this application. Private invoice binaries are not embedded in detailed workbooks. Follow the live acceptance gate before entering real finances.
