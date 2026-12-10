@@ -1,0 +1,4 @@
+Timestamp,Email Address,Name and Contact Number,Number of Adults,Number of kids above age 5,Are you interested in doing Bible readings/prayers?,Please provide Mass intentions if any
+2026-11-07 10:00:00,sample.family@example.invalid,Sample Family 780-555-0142,2,3,Yes,For our family
+2026-11-07 10:05:00,river.family@example.invalid,River Family 780-555-0143,2,1,No,
+2026-11-07 10:10:00,meadow.family@example.invalid,Meadow Family 780-555-0144,1,0,Yes,Thanksgiving
