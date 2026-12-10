@@ -64,7 +64,7 @@ export function Shell() {
           <strong>
             ETCF <span>Finance</span>
           </strong>
-          <small>Monthly Mass finances</small>
+          <small>Finance system</small>
         </div>
         <button
           className="icon-button mobile-only"

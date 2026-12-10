@@ -12,6 +12,7 @@ import {
   Paperclip,
   Save,
   LockKeyhole,
+  ChevronDown,
 } from "lucide-react";
 import type { Attachment, Expense, PaymentMethod } from "../domain/models";
 import { paymentMethods } from "../domain/models";
@@ -400,8 +401,14 @@ function ExpenseForm({ expenseId }: { expenseId?: string }) {
             }}
             disabled={saving}
           />
-          <details className="quick-more">
-            <summary>More details (optional)</summary>
+          <details className="quick-more expense-details">
+            <summary>
+              <span>
+                <strong>More details (optional)</strong>
+                <small>Payment method, tax, invoice number, status and notes</small>
+              </span>
+              <ChevronDown size={22} aria-hidden="true" />
+            </summary>
             <div className="form-grid">
               <Field label="Payment method">
                 <select

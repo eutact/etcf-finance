@@ -4467,6 +4467,59 @@ kbd {
 .quick-more > .form-grid {
   margin-block: 12px;
 }
+.quick-more.expense-details {
+  padding: 0;
+  margin-top: 20px;
+  border: 1px solid #d8d2e6;
+  border-radius: 6px;
+  overflow: hidden;
+}
+.expense-details > summary {
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 68px;
+  margin: 0;
+  padding: 16px 18px;
+  background: #f4f2f9;
+  color: var(--indigo);
+  list-style: none;
+}
+.expense-details > summary::-webkit-details-marker {
+  display: none;
+}
+.expense-details > summary:hover {
+  background: #eeebf5;
+}
+.expense-details > summary:focus-visible {
+  outline: 2px solid var(--indigo);
+  outline-offset: -4px;
+}
+.expense-details > summary strong,
+.expense-details > summary small {
+  display: block;
+}
+.expense-details > summary strong {
+  font-size: 15px;
+  font-weight: 600;
+}
+.expense-details > summary small {
+  margin-top: 4px;
+  color: #635970;
+  font-size: 12px;
+}
+.expense-details > summary svg {
+  flex-shrink: 0;
+}
+.expense-details[open] > summary {
+  border-bottom: 1px solid #d8d2e6;
+}
+.expense-details[open] > summary svg {
+  transform: rotate(180deg);
+}
+.quick-more.expense-details > .form-grid {
+  padding: 20px 18px;
+  margin: 0;
+}
 .quick-save {
   width: 100%;
   min-height: 51px;
